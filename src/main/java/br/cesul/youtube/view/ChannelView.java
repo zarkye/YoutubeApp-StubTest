@@ -13,6 +13,8 @@ import javafx.scene.layout.AnchorPane;
 import javafx.stage.Stage;
 import javafx.util.Duration;
 
+import java.io.File;
+
 public class ChannelView {
     @FXML
     public AnchorPane rootPane;
@@ -118,8 +120,8 @@ public class ChannelView {
             );
         });
 
-        Image userImage = new Image(getClass().getResourceAsStream("/br/cesul/youtube/images/channel_photo.png"));
-        Image backgroundImage = new Image(getClass().getResourceAsStream("/br/cesul/youtube/images/channel_background.png"));
+        Image userImage = new Image(String.valueOf(new File("/br/cesul/youtube/images/channel_image.png")));
+        Image backgroundImage = new Image(String.valueOf(new File("/br/cesul/youtube/images/channel_background.png")));
         channelImage.setImage(userImage);
         channelBackgroundImage.setImage(backgroundImage);
     }
